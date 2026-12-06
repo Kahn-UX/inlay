@@ -1,0 +1,30 @@
+:root { color-scheme: dark light; --bg: #0c0d10; --card: #16181d; --text: #eceef2; --dim: #9aa0ab; --accent: #8bf25a; --line: #262a31; }
+@media (prefers-color-scheme: light) { :root { --bg: #f6f6f8; --card: #ffffff; --text: #16181d; --dim: #5d6470; --accent: #2f7d12; --line: #e2e4e9; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+header { margin-bottom: 32px; }
+.mark { display: block; }
+.mark img { display: block; width: 192px; height: auto; margin-left: -6px; }
+.maker { font: 600 11px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.24em; color: var(--dim); margin-top: 8px; }
+.sub { color: var(--dim); margin-top: 2px; }
+nav { margin-top: 16px; display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { font-size: 28px; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 34px 0 8px; }
+p, li { color: var(--text); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; margin: 18px 0; }
+.dim { color: var(--dim); font-size: 15px; }
+ul { padding-left: 22px; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: 22px 0; }
+.shots figure { margin: 0; }
+.shots img { display: block; max-width: 100%; width: auto; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.shots figcaption { color: var(--dim); font-size: 14px; margin-top: 6px; }
+.wide { grid-column: 1 / -1; }
+.draft { border-color: var(--accent); }
+kbd { font: 600 14px/1 ui-monospace, "SF Mono", Menlo, monospace; background: var(--card); border: 1px solid var(--line); border-radius: 5px; padding: 2px 5px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--dim); font-weight: 600; }
